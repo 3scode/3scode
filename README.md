@@ -60,7 +60,6 @@ const trisno = {
 2. ⭐ Starred [ShadowySphinX/Opencode-Unlimited-Limit-Bypass-](https://github.com/ShadowySphinX/Opencode-Unlimited-Limit-Bypass-)
 3. 🚀 Pushed 0 commit in [3scode/form-ki](https://github.com/3scode/form-ki)
 4. 🌿 Created branch `prod` in [3scode/form-ki](https://github.com/3scode/form-ki)
-5. 📢 Made [3scode/zsh](https://github.com/3scode/zsh) public
 <!--RECENT_ACTIVITY:end-->
 
 ---
