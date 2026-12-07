@@ -58,7 +58,6 @@ const trisno = {
 <!--RECENT_ACTIVITY:start-->
 1. 🚀 Pushed 0 commit in [3scode/peppycell](https://github.com/3scode/peppycell)
 2. ⭐ Starred [ShadowySphinX/Opencode-Unlimited-Limit-Bypass-](https://github.com/ShadowySphinX/Opencode-Unlimited-Limit-Bypass-)
-3. 🚀 Pushed 0 commit in [3scode/form-ki](https://github.com/3scode/form-ki)
 <!--RECENT_ACTIVITY:end-->
 
 ---
