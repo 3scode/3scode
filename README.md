@@ -56,7 +56,7 @@ const trisno = {
 
 <!--RECENT_ACTIVITY:last_update-->
 <!--RECENT_ACTIVITY:start-->
-1. 🚀 Pushed 0 commit in [3scode/peppycell](https://github.com/3scode/peppycell)
+No recent activity found.
 <!--RECENT_ACTIVITY:end-->
 
 ---
